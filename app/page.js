@@ -1,10 +1,37 @@
 export default function BecomingMusicLandingPage() {
-  const platforms = ["Spotify", "Apple Music", "Audiomack", "YouTube"];
-  const socials = ["Instagram", "TikTok", "X", "YouTube"];
+  const platforms = [
+    {
+      name: "Spotify",
+      link: "https://open.spotify.com/user/31iadsgm2sgwkclc6vxrq6qjqfei?si=f4310ac186724816",
+    },
+    { name: "Apple Music", link: "#" },
+    { name: "Audiomack", link: "https://audiomack.com/samuelyussif324" },
+    { name: "YouTube", link: "https://www.youtube.com/@djaysam-am" },
+  ];
+
+  const socials = [
+    { name: "Instagram", link: "https://www.instagram.com/dsamuelyussif/" },
+    {
+      name: "TikTok",
+      link: "https://www.tiktok.com/@djaysammusic?is_from_webapp=1&sender_device=pc",
+    },
+    { name: "X", link: "#" },
+    { name: "YouTube", link: "https://www.youtube.com/@djaysam-am" },
+  ];
+
   const phases = [
-    ["Stage 1", "The heart, message, and story behind Becoming."],
-    ["Stage 2", "Visual rollout, snippets, and anticipation-building."],
-    ["Stage 3", "Release day, streaming links, and community engagement."],
+    [
+      "Stage 1",
+      "The heart behind Becoming — the story, the struggles, and the faith that started it all.",
+    ],
+    [
+      "Stage 2",
+      "Moments, visuals, and sounds — sharing the journey before the release.",
+    ],
+    [
+      "Stage 3",
+      "The release — when the story becomes yours as much as it is mine.",
+    ],
   ];
 
   return (
@@ -28,9 +55,9 @@ export default function BecomingMusicLandingPage() {
               </h1>
 
               <p className="text-lg md:text-xl text-white/85 max-w-xl leading-8 mb-8">
-                A journey of faith, hope, and growth. Step into the story behind the
-                music, follow the release, and stay close to every moment of what is
-                unfolding.
+                A journey of faith, hope, and growth. This project is more than music —
+                it is a story of becoming. Every sound, every word, every moment
+                reflects a path through struggle, healing, and purpose.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -65,22 +92,32 @@ export default function BecomingMusicLandingPage() {
       <section className="max-w-6xl mx-auto px-6 py-20" id="about">
         <div className="grid md:grid-cols-2 gap-8">
           <div className="rounded-3xl border border-[#d8c5af] bg-white/70 p-8 shadow-lg backdrop-blur-sm">
-            <p className="text-sm uppercase tracking-[0.3em] text-[#8b6f52] mb-4">About the Project</p>
-            <h2 className="text-3xl md:text-4xl font-semibold mb-5">More than a song</h2>
+            <p className="text-sm uppercase tracking-[0.3em] text-[#8b6f52] mb-4">
+              About the Project
+            </p>
+            <h2 className="text-3xl md:text-4xl font-semibold mb-5">
+              More than a song
+            </h2>
             <p className="text-[#4a3d31] leading-8">
-              Becoming is a reflective music project shaped by pain, faith, healing,
-              and growth. This page gives listeners a place to connect with the
-              message, the visuals, and the journey behind the sound.
+              Becoming is a deeply personal music project inspired by real
+              experiences, faith, and growth. It is a soundscape of transformation
+              — from uncertainty to clarity, from pain to purpose. This is not
+              just something you listen to, it is something you feel.
             </p>
           </div>
 
           <div className="rounded-3xl border border-[#d8c5af] bg-[#fff8f0] p-8 shadow-lg">
-            <p className="text-sm uppercase tracking-[0.3em] text-[#8b6f52] mb-4">Why this site</p>
-            <h2 className="text-3xl md:text-4xl font-semibold mb-5">A home for your story</h2>
+            <p className="text-sm uppercase tracking-[0.3em] text-[#8b6f52] mb-4">
+              Why this site
+            </p>
+            <h2 className="text-3xl md:text-4xl font-semibold mb-5">
+              A home for your story
+            </h2>
             <p className="text-[#4a3d31] leading-8">
-              Use this website to introduce your brand, showcase your cover art,
-              announce releases, collect fan emails, and link people to streaming
-              platforms and social media in one clean experience.
+              This space is where the journey unfolds. From early ideas to final
+              releases, from quiet reflections to shared moments — everything
+              about Becoming lives here. Stay connected, follow the process, and
+              be part of the story.
             </p>
           </div>
         </div>
@@ -90,23 +127,30 @@ export default function BecomingMusicLandingPage() {
         <div className="rounded-[2rem] border border-[#d8c5af] bg-gradient-to-br from-[#fff8f0] to-[#f3e4d3] p-8 md:p-10 shadow-xl">
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-8">
             <div>
-              <p className="text-sm uppercase tracking-[0.3em] text-[#8b6f52] mb-3">Listen</p>
-              <h2 className="text-3xl md:text-4xl font-semibold">Where people can hear it</h2>
+              <p className="text-sm uppercase tracking-[0.3em] text-[#8b6f52] mb-3">
+                Listen
+              </p>
+              <h2 className="text-3xl md:text-4xl font-semibold">
+                Where people can hear it
+              </h2>
             </div>
             <p className="text-[#6c5a48] max-w-xl leading-7">
-              Replace these buttons with your real streaming links once the song is live.
+              Listen to Becoming across your favorite platforms and experience the
+              story through sound.
             </p>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {platforms.map((platform) => (
               <a
-                key={platform}
-                href="#"
+                key={platform.name}
+                href={platform.link}
                 className="rounded-2xl border border-[#e2d1bf] bg-white/80 px-5 py-4 hover:bg-white transition"
               >
-                <div className="text-lg font-medium">{platform}</div>
-                <div className="text-sm text-[#8b6f52] mt-1">Add your link</div>
+                <div className="text-lg font-medium">{platform.name}</div>
+                <div className="text-sm text-[#8b6f52] mt-1">
+                  {platform.link === "#" ? "Coming soon" : "Open link"}
+                </div>
               </a>
             ))}
           </div>
@@ -116,7 +160,9 @@ export default function BecomingMusicLandingPage() {
       <section className="max-w-6xl mx-auto px-6 py-20" id="updates">
         <div className="grid lg:grid-cols-2 gap-8 items-stretch">
           <div className="rounded-3xl border border-[#d8c5af] bg-white/70 p-8 shadow-lg backdrop-blur-sm">
-            <p className="text-sm uppercase tracking-[0.3em] text-[#8b6f52] mb-4">Release Journey</p>
+            <p className="text-sm uppercase tracking-[0.3em] text-[#8b6f52] mb-4">
+              Release Journey
+            </p>
             <div className="space-y-6">
               {phases.map(([title, text]) => (
                 <div key={title} className="border-l border-[#d2b899] pl-5">
@@ -128,11 +174,14 @@ export default function BecomingMusicLandingPage() {
           </div>
 
           <div className="rounded-3xl border border-[#d8c5af] bg-[#fff8f0] p-8 shadow-lg">
-            <p className="text-sm uppercase tracking-[0.3em] text-[#8b6f52] mb-4">Stay Connected</p>
+            <p className="text-sm uppercase tracking-[0.3em] text-[#8b6f52] mb-4">
+              Stay Connected
+            </p>
             <h2 className="text-3xl font-semibold mb-4">Join the journey</h2>
             <p className="text-[#5f4e3f] leading-8 mb-6">
-              Let people subscribe for updates, early announcements, live sessions,
-              release reminders, and personal reflections behind the music.
+              Stay close to the journey. Get updates, early releases,
+              behind-the-scenes moments, and personal reflections as Becoming
+              unfolds.
             </p>
 
             <form className="space-y-4">
@@ -160,17 +209,19 @@ export default function BecomingMusicLandingPage() {
       <section className="max-w-6xl mx-auto px-6 pb-20">
         <div className="rounded-[2rem] border border-[#d8c5af] bg-gradient-to-r from-[#fff8f0] to-[#f3e4d3] p-8 md:p-10 flex flex-col md:flex-row gap-6 md:items-center md:justify-between shadow-xl">
           <div>
-            <p className="text-sm uppercase tracking-[0.3em] text-[#8b6f52] mb-3">Socials</p>
-            <h2 className="text-3xl font-semibold">Let them find you everywhere</h2>
+            <p className="text-sm uppercase tracking-[0.3em] text-[#8b6f52] mb-3">
+              Socials
+            </p>
+            <h2 className="text-3xl font-semibold">Connect with me</h2>
           </div>
           <div className="flex flex-wrap gap-3">
             {socials.map((item) => (
               <a
-                key={item}
-                href="#"
+                key={item.name}
+                href={item.link}
                 className="rounded-full border border-[#d9c6b2] bg-white/85 px-5 py-2 text-[#4a3d31] hover:bg-white transition"
               >
-                {item}
+                {item.name}
               </a>
             ))}
           </div>
